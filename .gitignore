@@ -1,0 +1,28 @@
+# Generated training and evaluation artifacts
+checkpoints/
+runs/
+results/
+data/blocks/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.npy
+*.npz
+!splits/*/split.npz
+# Python / environments / local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+*.so
+*.o
+*.log
