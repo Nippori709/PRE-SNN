@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pre-snn"
+version = "1.0.0"
+description = "Adaptive RF observation and inference using a spiking neural network"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23", "PyYAML>=6.0", "torch>=2.0", "tqdm>=4.64", "scipy>=1.8"]
+
+[tool.setuptools.packages.find]
+include = ["presnn*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

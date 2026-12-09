@@ -1,0 +1,2345 @@
+{
+  "format_version": 1,
+  "source": "ManySig",
+  "length": 256,
+  "tx_ids": [
+    "14-10",
+    "14-7",
+    "20-15",
+    "20-19",
+    "6-15",
+    "8-20"
+  ],
+  "rx_ids": [
+    "1-1",
+    "1-19",
+    "14-7",
+    "18-2",
+    "19-2",
+    "2-1",
+    "2-19",
+    "20-1",
+    "3-19",
+    "7-14",
+    "7-7",
+    "8-8"
+  ],
+  "day_ids": [
+    "2021_03_01",
+    "2021_03_08",
+    "2021_03_15",
+    "2021_03_23"
+  ],
+  "equalized_ids": [
+    0,
+    1
+  ],
+  "max_sig": 1000,
+  "blocks": [
+    {
+      "path": "blocks/tx000_rx000_day00_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 0,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx000_day01_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 0,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx000_day02_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 0,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx000_day03_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 0,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx001_day00_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 1,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx001_day01_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 1,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx001_day02_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 1,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx001_day03_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 1,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx002_day00_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 2,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx002_day01_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 2,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx002_day02_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 2,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx002_day03_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 2,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx003_day00_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 3,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx003_day01_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 3,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx003_day02_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 3,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx003_day03_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 3,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx004_day00_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 4,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx004_day01_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 4,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx004_day02_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 4,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx004_day03_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 4,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx005_day00_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 5,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx005_day01_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 5,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx005_day02_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 5,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx005_day03_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 5,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx006_day00_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 6,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx006_day01_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 6,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx006_day02_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 6,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx006_day03_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 6,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx007_day00_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 7,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx007_day01_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 7,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx007_day02_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 7,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx007_day03_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 7,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx008_day00_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 8,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx008_day01_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 8,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx008_day02_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 8,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx008_day03_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 8,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx009_day00_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 9,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx009_day01_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 9,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx009_day02_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 9,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx009_day03_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 9,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx010_day00_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 10,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx010_day01_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 10,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx010_day02_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 10,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx010_day03_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 10,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx011_day00_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 11,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx011_day01_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 11,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx011_day02_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 11,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx000_rx011_day03_eq1.npy",
+      "count": 1000,
+      "tx": 0,
+      "rx": 11,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx000_day00_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 0,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx000_day01_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 0,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx000_day02_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 0,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx000_day03_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 0,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx001_day00_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 1,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx001_day01_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 1,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx001_day02_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 1,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx001_day03_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 1,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx002_day00_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 2,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx002_day01_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 2,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx002_day02_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 2,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx002_day03_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 2,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx003_day00_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 3,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx003_day01_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 3,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx003_day02_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 3,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx003_day03_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 3,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx004_day00_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 4,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx004_day01_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 4,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx004_day02_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 4,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx004_day03_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 4,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx005_day00_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 5,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx005_day01_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 5,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx005_day02_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 5,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx005_day03_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 5,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx006_day00_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 6,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx006_day01_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 6,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx006_day02_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 6,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx006_day03_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 6,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx007_day00_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 7,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx007_day01_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 7,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx007_day02_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 7,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx007_day03_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 7,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx008_day00_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 8,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx008_day01_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 8,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx008_day02_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 8,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx008_day03_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 8,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx009_day00_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 9,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx009_day01_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 9,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx009_day02_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 9,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx009_day03_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 9,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx010_day00_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 10,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx010_day01_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 10,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx010_day02_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 10,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx010_day03_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 10,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx011_day00_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 11,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx011_day01_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 11,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx011_day02_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 11,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx001_rx011_day03_eq1.npy",
+      "count": 1000,
+      "tx": 1,
+      "rx": 11,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx000_day00_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 0,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx000_day01_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 0,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx000_day02_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 0,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx000_day03_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 0,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx001_day00_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 1,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx001_day01_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 1,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx001_day02_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 1,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx001_day03_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 1,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx002_day00_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 2,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx002_day01_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 2,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx002_day02_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 2,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx002_day03_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 2,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx003_day00_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 3,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx003_day01_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 3,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx003_day02_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 3,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx003_day03_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 3,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx004_day00_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 4,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx004_day01_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 4,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx004_day02_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 4,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx004_day03_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 4,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx005_day00_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 5,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx005_day01_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 5,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx005_day02_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 5,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx005_day03_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 5,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx006_day00_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 6,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx006_day01_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 6,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx006_day02_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 6,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx006_day03_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 6,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx007_day00_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 7,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx007_day01_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 7,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx007_day02_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 7,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx007_day03_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 7,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx008_day00_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 8,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx008_day01_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 8,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx008_day02_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 8,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx008_day03_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 8,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx009_day00_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 9,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx009_day01_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 9,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx009_day02_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 9,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx009_day03_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 9,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx010_day00_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 10,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx010_day01_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 10,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx010_day02_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 10,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx010_day03_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 10,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx011_day00_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 11,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx011_day01_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 11,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx011_day02_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 11,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx002_rx011_day03_eq1.npy",
+      "count": 1000,
+      "tx": 2,
+      "rx": 11,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx000_day00_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 0,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx000_day01_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 0,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx000_day02_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 0,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx000_day03_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 0,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx001_day00_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 1,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx001_day01_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 1,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx001_day02_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 1,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx001_day03_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 1,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx002_day00_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 2,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx002_day01_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 2,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx002_day02_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 2,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx002_day03_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 2,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx003_day00_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 3,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx003_day01_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 3,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx003_day02_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 3,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx003_day03_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 3,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx004_day00_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 4,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx004_day01_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 4,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx004_day02_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 4,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx004_day03_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 4,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx005_day00_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 5,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx005_day01_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 5,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx005_day02_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 5,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx005_day03_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 5,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx006_day00_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 6,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx006_day01_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 6,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx006_day02_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 6,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx006_day03_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 6,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx007_day00_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 7,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx007_day01_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 7,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx007_day02_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 7,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx007_day03_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 7,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx008_day00_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 8,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx008_day01_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 8,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx008_day02_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 8,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx008_day03_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 8,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx009_day00_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 9,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx009_day01_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 9,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx009_day02_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 9,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx009_day03_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 9,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx010_day00_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 10,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx010_day01_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 10,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx010_day02_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 10,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx010_day03_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 10,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx011_day00_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 11,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx011_day01_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 11,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx011_day02_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 11,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx003_rx011_day03_eq1.npy",
+      "count": 1000,
+      "tx": 3,
+      "rx": 11,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx000_day00_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 0,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx000_day01_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 0,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx000_day02_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 0,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx000_day03_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 0,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx001_day00_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 1,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx001_day01_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 1,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx001_day02_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 1,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx001_day03_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 1,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx002_day00_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 2,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx002_day01_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 2,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx002_day02_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 2,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx002_day03_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 2,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx003_day00_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 3,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx003_day01_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 3,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx003_day02_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 3,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx003_day03_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 3,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx004_day00_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 4,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx004_day01_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 4,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx004_day02_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 4,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx004_day03_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 4,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx005_day00_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 5,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx005_day01_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 5,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx005_day02_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 5,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx005_day03_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 5,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx006_day00_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 6,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx006_day01_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 6,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx006_day02_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 6,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx006_day03_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 6,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx007_day00_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 7,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx007_day01_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 7,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx007_day02_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 7,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx007_day03_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 7,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx008_day00_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 8,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx008_day01_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 8,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx008_day02_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 8,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx008_day03_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 8,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx009_day00_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 9,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx009_day01_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 9,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx009_day02_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 9,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx009_day03_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 9,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx010_day00_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 10,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx010_day01_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 10,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx010_day02_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 10,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx010_day03_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 10,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx011_day00_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 11,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx011_day01_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 11,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx011_day02_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 11,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx004_rx011_day03_eq1.npy",
+      "count": 1000,
+      "tx": 4,
+      "rx": 11,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx000_day00_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 0,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx000_day01_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 0,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx000_day02_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 0,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx000_day03_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 0,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx001_day00_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 1,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx001_day01_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 1,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx001_day02_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 1,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx001_day03_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 1,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx002_day00_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 2,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx002_day01_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 2,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx002_day02_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 2,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx002_day03_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 2,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx003_day00_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 3,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx003_day01_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 3,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx003_day02_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 3,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx003_day03_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 3,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx004_day00_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 4,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx004_day01_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 4,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx004_day02_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 4,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx004_day03_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 4,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx005_day00_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 5,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx005_day01_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 5,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx005_day02_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 5,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx005_day03_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 5,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx006_day00_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 6,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx006_day01_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 6,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx006_day02_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 6,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx006_day03_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 6,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx007_day00_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 7,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx007_day01_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 7,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx007_day02_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 7,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx007_day03_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 7,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx008_day00_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 8,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx008_day01_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 8,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx008_day02_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 8,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx008_day03_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 8,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx009_day00_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 9,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx009_day01_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 9,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx009_day02_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 9,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx009_day03_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 9,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx010_day00_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 10,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx010_day01_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 10,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx010_day02_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 10,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx010_day03_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 10,
+      "day": 3,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx011_day00_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 11,
+      "day": 0,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx011_day01_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 11,
+      "day": 1,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx011_day02_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 11,
+      "day": 2,
+      "equalized": 1
+    },
+    {
+      "path": "blocks/tx005_rx011_day03_eq1.npy",
+      "count": 1000,
+      "tx": 5,
+      "rx": 11,
+      "day": 3,
+      "equalized": 1
+    }
+  ],
+  "num_samples": 288000
+}

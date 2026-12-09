@@ -1,0 +1,67 @@
+{
+  "experiment": {
+    "seed": 42,
+    "output_dir": "runs/id",
+    "device": "cuda",
+    "deterministic": false
+  },
+  "data": {
+    "manifest": "data/manifest.json",
+    "normalize": true,
+    "batch_size": 256,
+    "num_workers": 4,
+    "pin_memory": true
+  },
+  "split": {
+    "protocol": "in_domain",
+    "seed": 42,
+    "cache_dir": "splits/id",
+    "train_ratio": 0.8,
+    "val_ratio": 0.1,
+    "reuse": true,
+    "test_rx": null,
+    "val_rx": null,
+    "test_day": null,
+    "val_day": null
+  },
+  "model": {
+    "input_length": 256,
+    "num_steps": 8,
+    "warmup_steps": 2,
+    "progressive_observation": true,
+    "beta": 0.95,
+    "threshold": 1.0,
+    "surrogate_scale": 5.0,
+    "dropout": 0.25
+  },
+  "training": {
+    "epochs": 120,
+    "progress": false,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "early_stopping_patience": 12,
+    "lr_factor": 0.5,
+    "lr_patience": 4,
+    "min_lr": "1e-06",
+    "grad_clip": 5.0,
+    "amp": true,
+    "resume": false,
+    "augment": {
+      "enabled": true,
+      "time_shift": 4,
+      "gain_jitter": 0.05,
+      "phase_jitter_deg": 10.0,
+      "additive_noise_std": 0.01
+    },
+    "loss": {
+      "tws_power": 1.0,
+      "lambda_halting": 0.015,
+      "halting_start_step": 2,
+      "halting_margin_center": 0.0,
+      "halting_temperature": 0.5,
+      "lambda_spike": 0.005
+    },
+    "head_stage1_beta": 0.75
+  }
+}
